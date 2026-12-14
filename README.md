@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="./profile_header.jpg" alt="Unai Pérez - Backend &amp; Full-stack Engineer" width="100%" />
+  <img src="./profile_header.jpg" alt="Unai Perez - Backend Software Engineer" width="100%" />
 </div>
 
 <div align="center">
-  <h3>Backend &amp; Full-stack Engineer | PHP (Symfony, Laravel) · Vue / Next.js | Clean Architecture &amp; REST APIs</h3>
+  <h3>Software Engineer | Backend Developer (PHP, Laravel, Symfony) | Clean Architecture & APIs</h3>
 
   <a href="https://www.linkedin.com/in/unai-perez/"><img src="https://img.shields.io/badge/LinkedIn-unai--perez-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:updev96@gmail.com"><img src="https://img.shields.io/badge/Email-updev96%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -39,10 +39,9 @@ I excel at taking features end-to-end—from concept to production—while impro
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG_(pgvector)-336791?style=for-the-badge)
 
-**Frontend & Testing:**
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+**Testing & Frontend (Basics):**
 ![TDD](https://img.shields.io/badge/TDD_(Pest/PHPUnit)-8A2BE2?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
 ---
 
